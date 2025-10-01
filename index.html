@@ -63,13 +63,182 @@
             </ul>
         </div>
         <main id="main">
+            <!-- the top main  -->
             <div id="nav">
                 <a id="collops" onclick="hideSide(event)" href=""><ion-icon name="menu-outline"></ion-icon></a>
                 <div class="input">
-                    <input id="input" placeholder="Thank you..." type="text">
+                    <input id="input" placeholder="Search here..." type="text">
                     <a href="#"><ion-icon id="search" name="search-outline"></ion-icon></a>
                 </div>
                 <img id="profileImg" src="assets/images/Nabi.png" alt="Profile">
+            </div>
+            <!-- the boxes -->
+            <div id="box">
+                <div class="box">
+                    <div>
+                        <h1>80</h1>
+                        <span>Sales</span>
+                    </div>
+                    <a href="#"><ion-icon class="boxIcon" name="log-out-outline"></ion-icon></span></a>
+                </div>
+                <div class="box">
+                    <div>
+                        <h1>284</h1>
+                        <span>Comments</span>
+                    </div>
+                    <a href="#"><ion-icon class="boxIcon" name="chatbubble-outline"></ion-icon></span></a>
+                </div>
+                <div class="box">
+                    <div>
+                        <h1>$7,842</h1>
+                        <span>Earning</span>
+                    </div>
+                    <a href="#"><ion-icon class="boxIcon" name="log-out-outline"></ion-icon></span></a>
+                </div>
+                <div class="box">
+                    <div>
+                        <h1>1,504</h1>
+                        <span>Daily Views</span>
+                    </div>
+                    <a href="#"><ion-icon class="boxIcon" name="log-out-outline"></ion-icon></span></a>
+                </div>
+            </div>
+            <!-- ------------------------------ Recents orders and Customers -------------  -->
+            <div id="body">
+                <div id="order">
+                    <div class="recent">
+                        <h1>Recent Orders</h1>
+                        <a id="all" href="#">View All</a>
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Price</th>
+                                <th>Payment</th>
+                                <th class="align-right">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Mohammad Nabi</td>
+                                <td>$1200</td>
+                                <td>Paid</td>
+                                <td class="align-right">
+                                    <span class="weget">Delivered</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Mohammad Nabi</td>
+                                <td>$1200</td>
+                                <td>Paid</td>
+                                <td class="align-right">
+                                    <span class="weget">Pending</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Mohammad Nabi</td>
+                                <td>$1200</td>
+                                <td>Paid</td>
+                                <td class="align-right">
+                                    <span class="weget">Return</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Mohammad Nabi</td>
+                                <td>$1200</td>
+                                <td>Paid</td>
+                                <td class="align-right">
+                                    <span class="weget">In Progress</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Mohammad Nabi</td>
+                                <td>$1200</td>
+                                <td>Paid</td>
+                                <td class="align-right">
+                                    <span class="weget">Delivered</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Mohammad Nabi</td>
+                                <td>$1200</td>
+                                <td>Paid</td>
+                                <td class="align-right">
+                                    <span class="weget">Pending</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Mohammad Nabi</td>
+                                <td>$1200</td>
+                                <td>Paid</td>
+                                <td class="align-right">
+                                    <span class="weget">Return</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Mohammad Nabi</td>
+                                <td>$1200</td>
+                                <td>Paid</td>
+                                <td class="align-right">
+                                    <span class="weget">In Progress</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div id="customer">
+                    <h1>Recent Customers</h1>
+                    <div class="pro">
+                        <img class="rencetCustomers" src="/assets/images/Jenny.jpg" alt="">
+                        <div class="names">
+                            <h3>Sarah</h3>
+                            <span>Turkey</span>
+                        </div>
+                    </div>
+                    <div class="pro">
+                        <img class="rencetCustomers" src="/assets/images/oliver.jpg" alt="">
+                        <div class="names">
+                            <h3>Rob</h3>
+                            <span>England</span>
+                        </div>
+                    </div>
+                    <div class="pro">
+                        <img class="rencetCustomers" src="/assets/images/Ahmad.png" alt="">
+                        <div class="names">
+                            <h3>James</h3>
+                            <span>France</span>
+                        </div>
+                    </div>
+                    <div class="pro">
+                        <img class="rencetCustomers" src="/assets/images/Nabi.png" alt="">
+                        <div class="names">
+                            <h3>Mohammad Nabi</h3>
+                            <span>Italy</span>
+                        </div>
+                    </div>
+                    <div class="pro">
+                        <img class="rencetCustomers" src="/assets/images/oliver.jpg" alt="">
+                        <div class="names">
+                            <h3>Oliver</h3>
+                            <span>USA</span>
+                        </div>
+                    </div>
+                    <div class="pro">
+                        <img class="rencetCustomers" src="/assets/images/Ahmad.png" alt="">
+                        <div class="names">
+                            <h3>Ahmad</h3>
+                            <span>Germany</span>
+                        </div>
+                    </div>
+                    <div class="pro">
+                        <img class="rencetCustomers" src="/assets/images/Jenny.jpg" alt="">
+                        <div class="names">
+                            <h3>Jenny</h3>
+                            <span>Italy</span>
+                        </div>
+                    </div>
+                </div>
             </div>
         </main>
     </div>

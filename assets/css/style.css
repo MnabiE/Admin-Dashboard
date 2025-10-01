@@ -135,8 +135,9 @@ body {
 
 /* ----------------------- My codes ___________________________ */
 #main {
-      margin-left: 320px;
+      margin-left: 300px;
       transition: 0.4s;
+      padding: 10px;
 }
 
 
@@ -153,41 +154,181 @@ body {
       border-radius: 40px;
 }
 
+
 #nav a ion-icon {
       font-size: 50px;
+
 }
 
-.navigation.active{
-      width: 80px;
+/* main div a ion-icon:hover {
+      color: var(--black2);
+} */
+
+.navigation.active {
+      width: 100px;
       transition: 0.4s;
 }
 
-.navigation.active .title{
+.navigation.active .title {
       display: none;
 }
 
-#main.active{
+#main.active {
       margin-left: 100px;
       transition: 0.4s;
 }
 
-.input{
+.input {
       width: 200px;
 }
-input{
-position: relative;  
-padding: 10px;
-width: 400px;
-border-radius: 10px; 
-}
-.input input{
-      position: absolute;
+
+input {
+      position: relative;
+      padding: 10px;
+      width: 400px;
+      border-radius: 10px;
+      border: 2px solid var(--black2);
 }
 
-.input #search{
+.input input {
+      position: absolute;
+      padding-left: 35px;
+}
+
+.input a #search {
       font-size: 25px;
       margin: 5px;
 }
-#input{
-      padding-left:30px;
+
+::placeholder {
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      font-size: 14px;
+}
+
+/* the box part  */
+#box {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      gap: 30px;
+      margin: 10px;
+}
+
+.box {
+      display: flex;
+      background-color: var(--white);
+      padding: 30px;
+      border-radius: 20px;
+      justify-content: space-between;
+      color: var(--blue);
+      box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+ion-icon.boxIcon {
+      font-size: 50px;
+      color: var(--black2);
+}
+
+div.box:hover {
+      background-color: var(--blue);
+      color: var(--white);
+      transition: 0.4s
+}
+
+/* ---------------------- Recents Part ---------------  */
+
+#body {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 30px;
+      position: relative;
+      width: 100%;
+      padding: 15px;
+}
+
+#order,
+#customer {
+      padding: 20px;
+      box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+      border-radius: 20px;
+}
+
+.recent {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 30px;
+}
+
+a#all {
+      text-decoration: none;
+      background-color: var(--blue);
+      color: var(--white);
+      padding: 5px 10px;
+      border-radius: 5px;
+      line-height: 15px;
+      font-size: 20px;
+}
+
+table {
+      padding-top: 100px;
+      width: 100%;
+      border-collapse: collapse;
+}
+
+td {
+      border-bottom: 2px solid var(--black2);
+      padding: 20px;
+}
+
+thead tr {
+      text-align: left;
+}
+
+tr th{
+      padding: 0 16px;
+      position: relative;
+}
+
+tbody tr:hover{
+background-color: var(--blue);
+color: var(--white);
+transition: 0.2s;
+}
+
+/* .align-right {
+      text-align: right;
+} */
+
+tr th:nth-child(4), td:nth-child(4){
+      text-align: right;
+}
+
+.weget{
+      color: var(--white);
+      padding: 4px;
+      border-radius: 5px;
+      cursor: pointer;
+}
+
+/* -------------------- Recent Customers ---------------- */
+
+img.rencetCustomers{
+      width: 40px;
+      border-radius: 20px;
+}
+div.pro{
+      display: flex;
+      align-items: center;
+      padding: 10px;
+      margin: 10px;
+}
+div.names{
+      margin-left: 20px;
+}
+
+div.pro:hover{
+      background-color: var(--blue);
+      color: var(--white);
+      border-radius: 10px;
+      transition: 0.2s;
 }
